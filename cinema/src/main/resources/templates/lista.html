@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Filmes</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background: #eee; }
+        a.botao { background: #2d6cdf; color: white; padding: 8px 14px;
+                  text-decoration: none; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <h1>Filmes cadastrados</h1>
+    <p><a class="botao" th:href="@{/filmes/novo}">+ Cadastrar filme</a></p>
+
+    <p th:if="${#lists.isEmpty(filmes)}">Nenhum filme cadastrado ainda.</p>
+
+    <table th:unless="${#lists.isEmpty(filmes)}">
+        <tr>
+            <th>Título</th>
+            <th>Gênero</th>
+            <th>Ano</th>
+            <th>Ações</th>
+        </tr>
+        <tr th:each="f : ${filmes}">
+            <td th:text="${f.titulo}"></td>
+            <td th:text="${f.genero}"></td>
+            <td th:text="${f.anoLancamento}"></td>
+            <td><a th:href="@{/filmes/{id}(id=${f.id})}">Ver detalhes</a></td>
+        </tr>
+    </table>
+</body>
+</html>
