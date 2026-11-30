@@ -33,7 +33,7 @@ Um filme pode ter várias análises.
 
 ## 🛠️ Tecnologias
 
-- **Java 17**
+- **Java 21**
 - **Spring Boot** (Spring Web)
 - **Thymeleaf** (páginas HTML dinâmicas)
 - **Maven**
@@ -62,7 +62,7 @@ src/main/resources/templates
 
 ### Pré-requisitos
 
-- [JDK 17](https://adoptium.net/) ou superior instalado
+- [JDK 21](https://adoptium.net/) ou superior instalado
 - (Opcional) NetBeans, IntelliJ ou outra IDE
 
 ### Pelo terminal
