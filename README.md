@@ -2,7 +2,7 @@
 
 Sistema web desenvolvido com **Spring MVC** que permite cadastrar filmes e registrar análises com nota para cada um deles. Projeto criado como protótipo para a seção de avaliações de uma casa cultural com sala de cinema.
 
-![Java](https://img.shields.io/badge/Java-17-orange?logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?logo=thymeleaf&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white)
